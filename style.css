@@ -1,0 +1,159 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+:root{
+   --cor-fundo: rgba(15,23,42,0.7);
+   --cor-titulo: rgb(97, 128, 221);
+   --cor-subtitulo: rgb(71, 167, 226);
+   --cor-letras: azure;
+   --cor-letra-roda: rgb(19, 31, 58);
+   --cor-sub-parag: rgba(34, 182, 179, 0.958);
+}
+
+body {
+   background-color: var(--cor-fundo);   
+}
+
+ .navega {
+    position: fixed;
+    top: 0;
+    background: var(--cor-letra-roda);
+    width: 100%;
+    z-index: 100;
+    padding: 1.5rem;
+ }
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.links {
+    padding: 10px 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: 1s;
+    color: rgb(60, 136, 168);
+    border: 3px solid rgb(78, 24, 129)
+ }
+
+.links:hover{/*hover faz mudar estilo quando passa o mouse em cima*/
+    background-color: antiquewhite;
+    transition: 1s;/*tempo de transicao do mouse*/
+ }
+
+.cabeca{
+   min-height: 90vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+
+.foto-perfil {
+   position: relative;
+   top:20px;
+    width: 250px;  /*largura*/
+    height: 250px;  /*altura*/
+    box-shadow: 0 0 30px rgba(0,0,0,0.75);  /* horiz.. e verti.. raio de desfoque*/
+    border-radius: 50%;  /*é usada para arredondar os cantos de um elemento*/
+    display: block; /*transforma um elemento em um bloco fazendo com que ele ocupe toda a largura disponível*/
+    margin: auto;  /*é usado para centralizar horizontalmente um elemento de bloco dentro de seu contêiner*/
+ }
+
+h1 {
+    text-align:center;
+    color: var(--cor-titulo);
+    font-size: 40px; 
+    margin: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.letra-maior {
+    font-size: 25px;
+    color: var(--cor-subtitulo);
+    margin: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+
+.paragrafo {
+    text-align: center;
+    color: var(--cor-letras);
+    font-size: 25px;
+}
+
+.sobre {
+   padding: 5rem 2rem;
+}
+
+h2 {
+    text-align: center;
+    color: var(--cor-subtitulo);
+    font-size: 30px;
+    margin: 3rem;
+}
+
+.sob_titulo {
+   font-size: 3rem;
+   padding: 2rem;
+}
+
+.sob_caixa {
+   padding: 1rem;
+   max-width: 600px;
+   margin: 0 auto;
+   border-radius: 1rem;
+   border: 2px solid var(--cor-titulo);
+}
+
+.caixa {
+    display: flex;  /*da algumas habilidades ao para organizar o layout*/
+    justify-content: center; /*centraliza os elementos dentro de um contêiner*/
+    align-items: center;  /*controla o alinhamento*/
+    flex-direction: row;  /*organiza os itens de um container em uma linha no caso, da esquerda pra direita*/
+    gap: 60px;  /*da um espaçamento entre as coisas*/
+    padding: 1rem;
+    margin: 25px;
+ }
+
+p {
+    color: var(--cor-letras);
+    text-align:center;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.curiculo{
+   margin: 70px 70px;
+   display: flex;
+   align-items: left;
+   font-size: 60px;
+   color: var(--cor-subtitulo);
+}
+
+.sub_curic{
+   display: flex;
+   align-items: left;
+   margin: 25px 70px;
+}
+
+.curric{
+   display: flex;
+   align-items: left;
+   margin: 25px 70px;
+}
+
+ footer {
+    padding: 10px;
+    background-color: var(--cor-letra-roda);
+    width: 100%;
+ }
+
+ /*comentario*/
+                  
