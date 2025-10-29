@@ -20,17 +20,16 @@ body {
 
  .navega {
     position: fixed;
-    top: 0;
+    top: 0; /*posiciona fixamente no topo da tela*/
     background: var(--cor-letra-roda);
     width: 100%;
-    z-index: 100;
-    padding: 1.5rem;
+    z-index: 100; /*deixou o elemento mais visivel por cima dos outros*/
+    padding: 1.5rem; /*espaçamento interno*/
  }
 
 .menu {
     display: flex;
-    justify-content: center;
-    list-style: none;
+    justify-content: center; /*alinha os itens no centro*/
     gap: 30px;
 }
 
@@ -49,15 +48,15 @@ body {
  }
 
 .cabeca{
-   min-height: 90vh;
+   min-height: 90vh; /*altura minima de um elemento sera de 90% da altura da janela de visu*/
    display: flex;
    justify-content: center;
-   align-items: center;
+   align-items: center; /*centraliza verticalmente dentro do container*/
    flex-direction: column;
 }
 
 .foto-perfil {
-   position: relative;
+   position: relative; /*foi usado para abaixar a imagem junto com o top*/
    top:20px;
     width: 250px;  /*largura*/
     height: 250px;  /*altura*/
@@ -106,7 +105,7 @@ h2 {
 
 .sob_caixa {
    padding: 1rem;
-   max-width: 600px;
+   max-width: 600px; /*largura maxima do texto*/
    margin: 0 auto;
    border-radius: 1rem;
    border: 2px solid var(--cor-titulo);
